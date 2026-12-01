@@ -266,7 +266,7 @@ DB_FILE        = "bot_database.json"
 
 # ── CHANGED: new admin id ──────────────────────────────
 ADMIN_IDS: set[int] = {
-    8811450472,
+    8695946179,
 }
 
 # ── MODS: grant/revoke/ban only — no DB / config edit ──
